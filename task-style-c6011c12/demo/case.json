@@ -1,0 +1,7 @@
+{
+  "case_id": "demo-style-c6011c12",
+  "output_contract": ["figures", "png_previews", "style_config", "asset_to_stage_mapping", "summary"],
+  "input": {
+    "description": "两张机制图需要统一风格（此处示例一张：EGFR→AKT 信号通路）"
+  }
+}

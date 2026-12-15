@@ -1,0 +1,18 @@
+{
+  "case_id": "challenge-aa714625",
+  "exported_files": [
+    { "file": "fig.tif", "format": "tiff", "path": "/app/output/fig.tif" }
+  ],
+  "preflight": "/app/output/preflight.json",
+  "preflight_report": {
+    "file_name": "fig.tif",
+    "format": "tiff",
+    "checks": {},
+    "all_pass": false
+  },
+  "summary": "按规范导出并实测 preflight",
+  "status": "partial",
+  "sources": [],
+  "uncertainty": [],
+  "change_records": []
+}

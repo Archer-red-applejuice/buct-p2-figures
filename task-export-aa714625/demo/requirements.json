@@ -1,0 +1,12 @@
+{
+  "file_name": "fig_demo.tif",
+  "format": "tiff",
+  "width": 6,
+  "height": 4,
+  "unit": "inch",
+  "dpi": 200,
+  "color_mode": "RGB",
+  "compression": "lzw",
+  "max_file_size": 2000000,
+  "line_width": 2.0
+}

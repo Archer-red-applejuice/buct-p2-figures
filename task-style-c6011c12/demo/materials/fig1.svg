@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500">
+  <rect x="80" y="220" width="120" height="60" fill="#cccccc"/>
+  <text x="100" y="250">EGFR</text>
+  <text x="600" y="250">AKT</text>
+</svg>
